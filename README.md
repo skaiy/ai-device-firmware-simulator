@@ -19,7 +19,7 @@
 
 本项目采用双重许可：
 
-- 社区使用：`LICENSE-AGPLv3`
+- 社区使用：`LICENSE`
 - 商业闭源集成、内部部署和 SaaS：需要与版权持有人签署商业授权，
   参考 `LICENSE-COMMERCIAL-DRAFT.md`
 

@@ -35,7 +35,7 @@ bin/sensecap-simctl firmware stop
 
 ## Licensing
 
-The project is available under `LICENSE-AGPLv3` unless a separate commercial
+The project is available under `LICENSE` unless a separate commercial
 license has been signed. Contributions must be covered by `CLA.md` so the
 copyright holder can continue offering both licenses.
 

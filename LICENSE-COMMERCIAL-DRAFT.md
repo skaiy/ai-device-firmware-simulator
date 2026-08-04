@@ -35,7 +35,7 @@ Unless the signed agreement says otherwise, the licensee may not:
 ## 3. Open-source alternative
 
 This commercial draft is an alternative to the GNU Affero General Public
-License, version 3.0 (`LICENSE-AGPLv3`). Users who do not have a signed
+License, version 3.0 (`LICENSE`). Users who do not have a signed
 commercial agreement may use the project only under the AGPLv3 terms.
 
 ## 4. Warranty and liability
