@@ -8,14 +8,16 @@ repository is created.
 
 Configure it with:
 
-- CLA document: `CLA.md` on the default branch;
+- CLA document: the published project CLA Gist:
+  https://gist.github.com/skaiy/8a2f61d7b545cb61f43a6be8fa938ad8
 - signature storage: a private or repository-owned signature store;
 - pull request check: required before merge;
 - bot permission: read/write pull requests and checks only;
 - administrator bypass: disabled except for documented release maintenance.
 
 The app configuration is intentionally not committed with an owner-specific
-repository URL. Set the URL after the GitHub repository name is finalized.
+repository URL. The repository is now `skaiy/ai-device-firmware-simulator`;
+keep the Gist synchronized with `CLA.md` whenever the CLA changes.
 
 ## Security rules
 
