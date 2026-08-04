@@ -1,0 +1,8 @@
+{
+  "project": "AI Device Firmware Simulator",
+  "version": "0.1.0",
+  "assets": {
+    "scenarios": "assets/scenarios",
+    "firmware": "../SenseCAP_WatcherAI应用开发/source/build"
+  }
+}

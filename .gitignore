@@ -1,0 +1,15 @@
+.DS_Store
+.idea/
+.vscode/
+
+build/
+artifacts/
+*.user
+*.swp
+
+qemu_efuse.bin
+qemu_flash.bin
+*.log
+
+# Local ESP-IDF and host tool state
+.espressif/

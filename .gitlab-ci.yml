@@ -1,0 +1,15 @@
+stages:
+  - compliance
+
+cla_gate:
+  stage: compliance
+  image: alpine:3.20
+  script:
+    - test -s CLA.md
+    - |
+      if [ "${CLA_GATE_ENABLED:-0}" != "1" ]; then
+        echo "CLA gate is disabled until an external signature service is configured."
+        exit 0
+      fi
+      test "${CLA_STATUS:-pending}" = "approved"
+      echo "CLA status approved by external service."
